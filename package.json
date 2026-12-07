@@ -47,7 +47,7 @@
         "@cucumber/gherkin": "^43.1.0"
     },
     "devDependencies": {
-        "@plurnk/plurnk-mimetypes": "^3.2.1",
+        "@plurnk/plurnk-mimetypes": "^3.2.2",
         "@types/node": "^26.6.11",
         "typescript": "^7.0.2"
     },
